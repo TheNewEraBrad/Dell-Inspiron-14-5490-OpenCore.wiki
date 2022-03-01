@@ -10,6 +10,8 @@ So you installed macOS, and you want to boot without your stupid 35 year old USB
 ![image](https://user-images.githubusercontent.com/79068208/156102986-92fc5001-bcbc-41a4-8604-7114f27aea89.png)  
 => Enter your password to mount the disk.
 ![image](https://user-images.githubusercontent.com/79068208/156103110-041dd5df-6f80-401b-addf-ea85e54f4760.png)  
+=> Quit MountEFI.  
+![image](https://user-images.githubusercontent.com/79068208/156103211-d428fbc8-37f1-458d-8ce4-ee81a00e8be5.png)  
 
 **--- Optimize CPU Power management ---**
 
