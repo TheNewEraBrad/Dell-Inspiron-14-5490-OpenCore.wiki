@@ -1,0 +1,1 @@
+Most info here is from [Dortania's OpenCore Install Guide](https://dortania.github.io/OpenCore-Post-Install/) and [OpenCore Post-Install](https://dortania.github.io/OpenCore-Post-Install/), all credit goes to them and their amazing guides.
