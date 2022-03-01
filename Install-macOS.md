@@ -1,3 +1,5 @@
+_Credits to Dortania for the images_
+
 Okay, so you're sitting at this Github Wiki going
 
 `_Alright, how do you install macOS, get to the point!_`
