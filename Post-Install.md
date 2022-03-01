@@ -16,7 +16,3 @@ So you installed macOS, and you want to boot without your stupid 35 year old USB
 ![image](https://user-images.githubusercontent.com/79068208/156103390-57af2489-33b2-4291-873c-b746e2022b3a.png)  
 => Copy over the EFI from your USB to the EFI partition.  
 => Reboot and enjoy!
-
-**--- Optimize CPU Power management ---**
-
-=> Download [CPUFriend](https://github.com/acidanthera/CPUFriend/releases) and copy it over to `/Volumes/EFI/EFI/OC/Kexts`.
