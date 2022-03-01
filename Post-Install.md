@@ -8,6 +8,8 @@ So you installed macOS, and you want to boot without your stupid 35 year old USB
 => Mount your disk's EFI partition.  
 ![image](https://user-images.githubusercontent.com/79068208/156102964-ac0b301c-728c-4016-ba45-b37085beb5e7.png)  
 ![image](https://user-images.githubusercontent.com/79068208/156102986-92fc5001-bcbc-41a4-8604-7114f27aea89.png)  
+=> Enter your password to mount the disk.
+![image](https://user-images.githubusercontent.com/79068208/156103110-041dd5df-6f80-401b-addf-ea85e54f4760.png)  
 
 **--- Optimize CPU Power management ---**
 
