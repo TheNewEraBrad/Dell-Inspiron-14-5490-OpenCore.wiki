@@ -15,7 +15,12 @@ Step 3: Select non-bootable and select FAT32 as the file system (Otherwise macOS
 ![image](https://user-images.githubusercontent.com/79068208/156100934-bb3ff7a5-adda-4e73-9c71-48eb54987ee1.png)  
 Step 4: Hit start and let it format.  
 ![image](https://user-images.githubusercontent.com/79068208/156101000-3810566e-6a35-49c6-baf9-48e72d6f135e.png)  
-Step 5: Remove the *.ico and *.bat files  
+Step 5: Remove the *.ico and *.bat files.  
 Step 6a: Create a folder called `com.apple.recovery.boot`.  
 Step 6b: Copy over the downloaded EFI to the USB.  
-![image](https://user-images.githubusercontent.com/79068208/156101254-1bb0e398-d81e-4f21-86bd-c0b9b41c5654.png)
+![image](https://user-images.githubusercontent.com/79068208/156101254-1bb0e398-d81e-4f21-86bd-c0b9b41c5654.png)  
+Step 7: Reboot your laptop and hit `<F12>`.  
+Step 8: Select your USB Drive in the UEFI boot tool. (Usually named `UEFI USB Device`)  
+Step 9: Select the boot entry on OpenCore (Whatever you named your partition).  
+
+Extras: Intel Wireless users should add [itlwm.kext](https://github.com/OpenIntelWireless/itlwm) for Wireless support. (Or you can use `AirportItlwm.kext` for recovery mode).
