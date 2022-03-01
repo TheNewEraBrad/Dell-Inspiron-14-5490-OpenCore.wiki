@@ -2,7 +2,7 @@
 
 Okay, so you're sitting at this Github Wiki going
 
-`_Alright, how do you install macOS, get to the point!_`
+`Alright, how do you install macOS, get to the point!`
 
 So here's what you do.
 
