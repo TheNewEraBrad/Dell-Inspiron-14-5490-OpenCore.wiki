@@ -17,6 +17,7 @@ Step 4: Hit start and let it format.
 ![image](https://user-images.githubusercontent.com/79068208/156101000-3810566e-6a35-49c6-baf9-48e72d6f135e.png)  
 Step 5: Remove the *.ico and *.bat files.  
 Step 6a: Create a folder called `com.apple.recovery.boot`.  
+Step 6b: Copy a [Downloaded macOS RecoveryImage](https://dortania.github.io/OpenCore-Install-Guide/installer-guide/winblows-install.html#downloading-macos) to the `com.apple.recovery.boot` folder.
 Step 6b: Copy over the downloaded EFI to the USB.  
 ![image](https://user-images.githubusercontent.com/79068208/156101254-1bb0e398-d81e-4f21-86bd-c0b9b41c5654.png)  
 Step 7: Reboot your laptop and hit `<F12>`.  
