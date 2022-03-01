@@ -1,4 +1,4 @@
-_Credits to Dortania for the images_
+**_Credits to Dortania for the images. Go visit their site for in-depth info._**
 
 Okay, so you're sitting at this Github Wiki going
 
