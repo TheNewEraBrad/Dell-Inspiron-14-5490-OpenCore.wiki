@@ -5,7 +5,9 @@ So you installed macOS, and you want to boot without your stupid 35 year old USB
 => Download [MountEFI](https://github.com/corpnewt/MountEFI).  
 => Unzip MountEFI and run the `.command` file.  
 ![image](https://user-images.githubusercontent.com/79068208/156102817-08c0fdde-f5e1-47da-931b-de8cec7b961b.png)  
-=> Mount your disk's EFI partition.
+=> Mount your disk's EFI partition.  
+![image](https://user-images.githubusercontent.com/79068208/156102964-ac0b301c-728c-4016-ba45-b37085beb5e7.png)  
+![image](https://user-images.githubusercontent.com/79068208/156102986-92fc5001-bcbc-41a4-8604-7114f27aea89.png)  
 
 **--- Optimize CPU Power management ---**
 
