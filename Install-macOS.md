@@ -6,7 +6,7 @@ Okay, so you're sitting at this Github Wiki going
 
 So here's what you do.
 
-Instructions for Michaelsoft Binbows
+**--- Instructions for Windows ---**
 
 Step 1: Download [Rufus.](https://rufus.ie)  
 Step 2: Select your flash drive. (Usually named Generic USB Media or something along those lines).  
@@ -28,4 +28,5 @@ Step 11: Format your Mac drive and follow the on-screen instructions.
 ![image](https://user-images.githubusercontent.com/79068208/156102163-d839ca3d-a4cb-45c4-b55c-6a8c4c244add.png)
 Step 12: Enjoy!  
 
-Extras: Intel Wireless users should add [itlwm.kext](https://github.com/OpenIntelWireless/itlwm) for Wireless support. (Or you can use `AirportItlwm.kext` for recovery mode).
+Extras: Intel Wireless users should add [itlwm.kext](https://github.com/OpenIntelWireless/itlwm) for Wireless support. (Or you can use `AirportItlwm.kext` for recovery mode).  
+Instructions for Mac and Linux coming soon!
