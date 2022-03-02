@@ -12,6 +12,9 @@ Instructions for Windows
 
 Step 1: Download [Rufus.](https://rufus.ie)  
 Step 2: Select your flash drive. (Usually named Generic USB Media or something along those lines).  
+
+> USB Name doesn't matter much.
+
 ![image](https://user-images.githubusercontent.com/79068208/156100382-ee41749c-c108-4932-9a38-87f42232a325.png)  
 Step 3: Select non-bootable and select FAT32 as the file system (Otherwise macOS cannot read the partition).  
 ![image](https://user-images.githubusercontent.com/79068208/156100934-bb3ff7a5-adda-4e73-9c71-48eb54987ee1.png)  
@@ -22,7 +25,8 @@ Step 6a: Create a folder called `com.apple.recovery.boot`.
 Step 6b: Copy a [Downloaded macOS RecoveryImage](https://dortania.github.io/OpenCore-Install-Guide/installer-guide/winblows-install.html#downloading-macos) to the `com.apple.recovery.boot` folder.  
 Step 6c: Copy over the downloaded EFI to the USB.  
 ![image](https://user-images.githubusercontent.com/79068208/156101254-1bb0e398-d81e-4f21-86bd-c0b9b41c5654.png)  
-Step 7: Reboot your laptop and hit `<F12>`.  
+Step 7a: Reboot your laptop and hit `<F12>`.  
+Step 7b: Press `<Space Bar>` for all available OpenCore boot options.
 Step 8: Select your USB Drive in the UEFI boot tool. (Usually named `UEFI USB Device`)  
 Step 9: Select the boot entry on OpenCore (Whatever you named your partition).  
 Step 10: Connect to WiFi in recovery.  
