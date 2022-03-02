@@ -75,6 +75,6 @@ Once you're finished, you'll be provided with a `CPUFriendDataProvider.kext` and
 Now that you're done, you can install the Kext into `EFI\OC\Kexts`.  
 * `ssdt_data.aml` users should add the SSDT to `EFI\OC\ACPI`.  
 
-After you add the kexts, open ProperTree and press Win+R to add all Kexts to `config.plist`.
+After you add the kexts, open ProperTree and press ⌘+R to add all Kexts to `config.plist`.
 
 > If you do choose to use `ssdt_data.aml`, note that `SSDT-PLUG` is no longer needed. However the setup for this SSDT is broken on HEDT platforms like X99 and X299, so we highly recommend `SSDT-PLUG` with `CPUFriendDataProvider.kext` instead.  
