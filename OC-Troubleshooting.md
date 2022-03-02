@@ -1,13 +1,20 @@
 Welcome to the troubleshooting page! This page includes the known issues & fixes for this EFI.
 
 **--- Boot issues ---**  
-Problem: Stuck on `[EB|#LOG:EXITBS:START]`
+Problem: Stuck on `[EB|#LOG:EXITBS:START]`.  
 Solution: Double check if `AppleXcpmCfgLock` is enabled in `Kernel > Quirks`.
+
+Problem: Stuck on `EndRandomSeed`.  
+Solution: Look at the above issue "Stuck on `[EB|#LOG:EXITBS:START]`."  
 
 **--- Known Post-install issues ---**   
 Problem: Sometimes when booting, trackpad doesn't work.  
 Explanation: ???
 Solution: Reboot with Tab keys and Space bar.  
+
+Problem: Setting the laptop to sleep for too long causes a kernel panic and a `Sleep Wake Failure from EFI` Error.  
+Explanation: Idk, probably related to CPU Power management.  
+Solution: Look at the [Fixing power management guide.](https://dortania.github.io/OpenCore-Post-Install/universal/pm.html)  
 
 Problem: Trackpad doesn't work with SSDT-GPI0  
 Explanation: Dell systems usually have an OS check for Windows & Linux before powering on I2C, but Darwin isn't listed.  
