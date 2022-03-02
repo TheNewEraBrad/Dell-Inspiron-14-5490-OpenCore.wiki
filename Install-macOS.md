@@ -33,7 +33,7 @@ Step 6b: Copy a [Downloaded macOS RecoveryImage](https://dortania.github.io/Open
 
 Step 6c: Copy over the downloaded EFI to the USB.  
 ![image](https://user-images.githubusercontent.com/79068208/156101254-1bb0e398-d81e-4f21-86bd-c0b9b41c5654.png)  
-Step 7a: Reboot your laptop and hit `<F12>`.    
+Step 7: Reboot your laptop and hit `<F12>`.    
 Step 8a: Select your USB Drive in the UEFI boot tool. (Usually named `UEFI USB Device`)  
 
 > Again, USB Name doesn't matter.
@@ -74,12 +74,12 @@ Step 3: Use the [createinstallmedia command](https://support.apple.com/en-us/HT2
 For Monterey, the command would be:  
 `sudo /Applications/Install\ macOS\ Monterey.app/Contents/Resources/createinstallmedia --volume /Volumes/MyVolume`.
 
-Step 4: Mount the EFI folder with [MountEFI.](https://github.com/corpnewt/MountEFI)  
+Step 4: Mount the EFI folder of the USB/microSD Drive with [MountEFI.](https://github.com/corpnewt/MountEFI)  
 Instructions on how to do so are [here.](https://github.com/TheNewEraBrad/Dell-Inspiron-14-5490-OpenCore/wiki/Post-Install#boot-from-main-drive)
 
 Step 5: Paste the EFI folder into the ESP.
 
-Step 6: Follow the rest from the [Windows Instructions.](https://github.com/TheNewEraBrad/Dell-Inspiron-14-5490-OpenCore/wiki/Install-macOS#instructions-for-windows)
+Step 6: Follow Step 7 and onwards from the [Windows Instructions.](https://github.com/TheNewEraBrad/Dell-Inspiron-14-5490-OpenCore/wiki/Install-macOS#instructions-for-windows)
 
 ------
 Extras
