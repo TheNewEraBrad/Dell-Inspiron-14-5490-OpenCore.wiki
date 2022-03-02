@@ -1,13 +1,16 @@
 Welcome to the troubleshooting page! This page includes the known issues & fixes for this EFI.
-
-**--- Boot issues ---**  
+-----------
+Boot issues
+-----------
 Problem: Stuck on `[EB|#LOG:EXITBS:START]`.  
 Solution: Double check if `AppleXcpmCfgLock` is enabled in `Kernel > Quirks`.
 
 Problem: Stuck on `EndRandomSeed`.  
 Solution: Look at the above issue "Stuck on `[EB|#LOG:EXITBS:START]`."  
 
-**--- Known Post-install issues ---**   
+-------------------
+Post-install issues
+-------------------  
 Problem: Sometimes when booting, trackpad doesn't work.  
 Explanation: ???  
 Solution: Reboot with Tab keys and Space bar.  
