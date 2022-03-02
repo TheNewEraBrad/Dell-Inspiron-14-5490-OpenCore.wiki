@@ -1,4 +1,4 @@
-_**This is a copy of the [Fixing power management guide](https://dortania.github.io/OpenCore-Post-Install/universal/pm.html) but with specific values to enter. Go over there for advanced tuning.**_
+_**This is a copy of Dortaia's [Fixing power management guide](https://dortania.github.io/OpenCore-Post-Install/universal/pm.html) but with specific values to enter. Go over there for advanced tuning.**_
 
 ---------------------------------------
 Verify that X86PlatformPlugin is loaded
