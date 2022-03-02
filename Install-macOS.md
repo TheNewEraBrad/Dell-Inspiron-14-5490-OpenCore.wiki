@@ -51,6 +51,36 @@ Step 11: Format your Mac drive and follow the on-screen instructions.
 
 Step 12: Enjoy!  
 
+----------------------
+Instructions for macOS
+----------------------
+
+Step 1: Download macOS from the App Store.
+
+![image](https://user-images.githubusercontent.com/79068208/156298370-f0ab1ed2-9674-4649-b902-9cb65ef99f22.png)
+
+> If not available, use the Recovery method instead.
+
+Step 2: Format your USB/microSD Card as `Mac OS Extended (Journaled)` with Disk Utility.
+
+> You might wanna press ⌘+2 for this one.
+
+![image](https://user-images.githubusercontent.com/79068208/156298583-0b162a98-a29d-462e-917f-f590118cdfc4.png)
+
+![image](https://user-images.githubusercontent.com/79068208/156298613-496cd5c6-10ea-47f2-a4ad-a479f2b8169b.png)
+
+Step 3: Use the [createinstallmedia command](https://support.apple.com/en-us/HT201372) on the USB/microSD drive.
+
+For Monterey, the command would be:  
+`sudo /Applications/Install\ macOS\ Monterey.app/Contents/Resources/createinstallmedia --volume /Volumes/MyVolume`.
+
+Step 4: Mount the EFI folder with [MountEFI.](https://github.com/corpnewt/MountEFI)  
+Instructions on how to do so are [here.](https://github.com/TheNewEraBrad/Dell-Inspiron-14-5490-OpenCore/wiki/Post-Install#boot-from-main-drive)
+
+Step 5: Paste the EFI folder into the ESP.
+
+Step 6: Follow the rest from the [Windows Instructions.](https://github.com/TheNewEraBrad/Dell-Inspiron-14-5490-OpenCore/wiki/Install-macOS#instructions-for-windows)
+
 ------
 Extras
 ------
