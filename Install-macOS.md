@@ -88,4 +88,4 @@ Intel Wireless users should add [itlwm.kext](https://github.com/OpenIntelWireles
 
 > NOTE: I tested `AirportItlwm` for recovery and found it was really slow. I'd recommend [HoRNDIS](https://joshuawise.com/horndis#available_versions) with an Android for USB Tethering instead.
 
-Instructions for Mac and Linux coming soon!
+Instructions for Linux coming soon!
