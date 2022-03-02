@@ -20,4 +20,15 @@ Boot from main drive
 => Eject the EFI partition and reboot.  
 => Enjoy!
 
-You have completed your journey, you have no use for this wiki anymore. Follow the [OpenCore Post-Install Guide](https://dortania.github.io/OpenCore-Post-Install/) for fine-tuning.
+-----
+Notes
+-----
+Sometimes you will see items like:
+
+> macOS SSD
+
+> macOS SSD - Data
+
+That is because Apple split the volume into User data and System data.
+
+> Kinda like some Linux & BSD distros splitting /home and the other folders.
