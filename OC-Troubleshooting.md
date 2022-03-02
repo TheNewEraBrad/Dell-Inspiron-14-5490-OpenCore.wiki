@@ -9,7 +9,7 @@ Solution: Look at the above issue "Stuck on `[EB|#LOG:EXITBS:START]`."
 
 **--- Known Post-install issues ---**   
 Problem: Sometimes when booting, trackpad doesn't work.  
-Explanation: ???
+Explanation: ???  
 Solution: Reboot with Tab keys and Space bar.  
 
 Problem: Setting the laptop to sleep for too long causes a kernel panic and a `Sleep Wake Failure from EFI` Error.  
