@@ -1,4 +1,4 @@
-So you installed macOS, and you want to boot without your stupid 35 year old USB2 drive. If so, this article is for you!  
+So you installed macOS, and you want to know what to do next with your hack. If so, this article is for you!  
 
 --------------------
 Boot from main drive
