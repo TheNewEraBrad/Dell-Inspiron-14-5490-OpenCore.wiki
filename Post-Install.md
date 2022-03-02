@@ -20,9 +20,10 @@ Boot from main drive
 => Eject the EFI partition and reboot.  
 => Enjoy!
 
------
-Notes
------
+------------------
+Notes for MountEFI
+------------------
+
 Sometimes you will see items like:
 
 > macOS SSD
