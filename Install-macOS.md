@@ -23,11 +23,17 @@ Step 4: Hit start and let it format.
 Step 5: Remove the *.ico and *.bat files.  
 Step 6a: Create a folder called `com.apple.recovery.boot`.  
 Step 6b: Copy a [Downloaded macOS RecoveryImage](https://dortania.github.io/OpenCore-Install-Guide/installer-guide/winblows-install.html#downloading-macos) to the `com.apple.recovery.boot` folder.  
+
+> You might get BaseSystem files instead of RecoveryImage files. Both do the pretty much the same thing anyway so it doesn't matter.
+
 Step 6c: Copy over the downloaded EFI to the USB.  
 ![image](https://user-images.githubusercontent.com/79068208/156101254-1bb0e398-d81e-4f21-86bd-c0b9b41c5654.png)  
-Step 7a: Reboot your laptop and hit `<F12>`.  
-Step 7b: Press `<Space Bar>` for all available OpenCore boot options.
-Step 8: Select your USB Drive in the UEFI boot tool. (Usually named `UEFI USB Device`)  
+Step 7a: Reboot your laptop and hit `<F12>`.    
+Step 8a: Select your USB Drive in the UEFI boot tool. (Usually named `UEFI USB Device`)  
+
+> Again, USB Name doesn't matter.
+
+Step 8b: Press `<Space Bar>` for all available OpenCore boot options.
 Step 9: Select the boot entry on OpenCore (Whatever you named your partition).  
 Step 10: Connect to WiFi in recovery.  
 
