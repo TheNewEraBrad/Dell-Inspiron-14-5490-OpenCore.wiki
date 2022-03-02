@@ -18,7 +18,7 @@ Solution: Reboot with Tab keys and Space bar.
 
 Problem: Setting the laptop to sleep for too long causes a kernel panic and a `Sleep Wake Failure from EFI` Error.  
 Explanation: Idk, probably related to CPU Power management.  
-Solution: Look at the [Fixing power management guide.](https://dortania.github.io/OpenCore-Post-Install/universal/pm.html)  
+Solution: Look at the [Fixing and Optimizing CPU power management guide.](https://github.com/TheNewEraBrad/Dell-Inspiron-14-5490-OpenCore/wiki/Fix-and-Optimize-CPU-Power-Management)  
 
 Problem: Trackpad doesn't work with SSDT-GPI0  
 Explanation: Dell systems usually have an OS check for Windows & Linux before powering on I2C, but Darwin isn't listed.  
