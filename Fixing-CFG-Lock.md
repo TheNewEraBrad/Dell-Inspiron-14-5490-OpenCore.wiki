@@ -24,12 +24,12 @@ So to fix it we have 2 options:
 Alright, I get it. How do you disable it?
 -----------------------------------------
 
-First, you need to check if your CFG-Lock is enabled. This is usually done with [ControlMsr32](https://github.com/acidanthera/OpenCorePkg) from OpenCore.  
+First, you need to check if your CFG-Lock is enabled. This is usually done with [ControlMsrE2](https://github.com/acidanthera/OpenCorePkg) from OpenCore.  
 
 -------------------------------
 Checking if CFG Lock is enabled
 -------------------------------
-Step 1: Download ControlMsr32.efi and drag it to EFI\OC\Tools.  
+Step 1: Download ControlMsrE2.efi and drag it to EFI\OC\Tools.  
 Step 2: Reboot, and select ControlMsr32.efi from the picker.  
 
 > You might need to press <Space Bar> first.
