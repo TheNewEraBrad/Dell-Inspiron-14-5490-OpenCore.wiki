@@ -27,7 +27,7 @@ Step 8: Select your USB Drive in the UEFI boot tool. (Usually named `UEFI USB De
 Step 9: Select the boot entry on OpenCore (Whatever you named your partition).  
 Step 10: Connect to WiFi in recovery.  
 
-> If you don't have a supported WiFi card, you can use [HoRNDIS](https://joshuawise.com/horndis#available_versions) for Android USB Tethering. Or you can go look at the extras section for alternatives.
+> If you don't have a supported WiFi card, you can use [HoRNDIS](https://joshuawise.com/horndis#available_versions) for Android USB Tethering. Or you can go look at the [Extras](https://github.com/TheNewEraBrad/Dell-Inspiron-14-5490-OpenCore/wiki/Install-macOS#extras) section for alternatives.
 
 Step 11: Format your Mac drive and follow the on-screen instructions.  
 ![image](https://user-images.githubusercontent.com/79068208/156102163-d839ca3d-a4cb-45c4-b55c-6a8c4c244add.png)  
