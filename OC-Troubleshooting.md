@@ -1,6 +1,10 @@
 Welcome to the troubleshooting page! This page includes the known issues & fixes for this EFI.
 
-**--- Known issues ---**   
+**--- Boot issues ---**  
+Problem: Stuck on `[EB|#LOG:EXITBS:START]`
+Solution: Double check if `AppleXcpmCfgLock` is enabled in `Kernel > Quirks`.
+
+**--- Known Post-install issues ---**   
 Problem: Sometimes when booting, trackpad doesn't work.  
 Explanation: ???
 Solution: Reboot with Tab keys and Space bar.  
