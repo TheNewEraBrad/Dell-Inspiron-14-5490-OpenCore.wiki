@@ -1,4 +1,5 @@
 Welcome to the troubleshooting page! This page includes the known issues & fixes for this EFI.
+
 -----------
 Boot issues
 -----------
