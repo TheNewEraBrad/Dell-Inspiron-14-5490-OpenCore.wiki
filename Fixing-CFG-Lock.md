@@ -56,4 +56,4 @@ Look guys, I'm really tired today, so y'all can refer to the [dreamwhite guide](
 Notes
 -----
 
-This Dell laptop always reports a locked register, but if you check with Grub shell, it will report disabled. Still have no idea on why that happens
+This Dell laptop always reports a locked register, but if you check with Grub shell, it will report disabled. Still have no idea on why that happens.
