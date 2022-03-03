@@ -51,3 +51,9 @@ Disabling CFG-Lock
 ------------------
 
 Look guys, I'm really tired today, so y'all can refer to the [dreamwhite guide](https://github.com/dreamwhite/bios-extraction-guide/tree/master/Dell) for disabling it.
+
+-----
+Notes
+-----
+
+This Dell laptop always reports a locked register, but if you check with Grub shell, it will report disabled. Still have no idea on why that happens
