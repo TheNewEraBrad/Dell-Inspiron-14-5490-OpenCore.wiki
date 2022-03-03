@@ -86,6 +86,8 @@ Extras
 ------
 Intel Wireless users should add [itlwm.kext](https://github.com/OpenIntelWireless/itlwm) for Wireless support. (Or you can use `AirportItlwm.kext` for recovery mode).  
 
+If you encounter issues booting, refer to the [OC Troubleshooting](https://github.com/TheNewEraBrad/Dell-Inspiron-14-5490-OpenCore/wiki/OC-Troubleshooting) section.
+
 > NOTE: I tested `AirportItlwm` for recovery and found it was really slow. I'd recommend [HoRNDIS](https://joshuawise.com/horndis#available_versions) with an Android for USB Tethering instead.
 
 Instructions for Linux coming soon!
