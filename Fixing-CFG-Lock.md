@@ -32,7 +32,7 @@ Checking if CFG Lock is enabled
 Step 1: Download ControlMsrE2.efi and drag it to EFI\OC\Tools.  
 Step 2: Reboot, and select ControlMsr32.efi from the picker.  
 
-> You might need to press <Space Bar> first.
+> You might need to press Space Bar first.
 
 Step 3: Watch the output  
 If you get something like:
