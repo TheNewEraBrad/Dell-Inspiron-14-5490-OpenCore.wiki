@@ -16,6 +16,7 @@ So to fix it we have 2 options:
 *   The 2 patches we use for this:  
         `AppleCpuPmCfgLock` for `AppleIntelPowerManagement.kext`  
         `AppleXcpmCfgLock` for the Kernel(XNU)  
+        `AppleXcpmExtraMsrs` for Extra XNU patches
 
 2. Patch our firmware to support MSR E2 write
 *   Very much preferred, as avoids patching allowing for greater flexibility regarding stability and OS upgrades
