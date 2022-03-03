@@ -49,7 +49,7 @@ EPP: Energy Performance Preference
 
 ![image](https://user-images.githubusercontent.com/79068208/156285517-773843a5-28e1-4e33-a750-52cbf7addc26.png)  
 
-Next up is the Energy Performance Preference, EPP. This tells macOS how fast to turbo up the CPU to its full clock. 00 will tell macOS to let the CPU go as fast as it can as quickly as it can while FF will tell macOS to take things slowly and let the CPU ramp up over a much longer period of time. Depending on what you're doing and the cooling on your machine, you may want to set something in the middle. Below chart can help out a bit: (I set `90` for Balance Power.)
+Next up is the Energy Performance Preference, EPP. This tells macOS how fast to turbo up the CPU to its full clock. 00 will tell macOS to let the CPU go as fast as it can as quickly as it can while FF will tell macOS to take things slowly and let the CPU ramp up over a much longer period of time. Depending on what you're doing and the cooling on your machine, you may want to set something in the middle. Below chart can help out a bit: (I set `7F` for Balance Performance but most would want `80` or `90`.)
 
 > 0x00-0x3F 	Max Performance  
 > 0x40-0x7F 	Balance performance  
