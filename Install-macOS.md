@@ -38,7 +38,7 @@ Step 8a: Select your USB Drive in the UEFI boot tool. (Usually named `UEFI USB D
 
 > Again, USB Name doesn't matter.
 
-Step 8b: Press `<Space Bar>` for all available OpenCore boot options.
+Step 8b: Press `<Space Bar>` for all available OpenCore boot options.  
 Step 9: Select the boot entry on OpenCore (Whatever you named your partition).  
 Step 10: Connect to WiFi in recovery.  
 
